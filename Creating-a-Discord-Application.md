@@ -15,4 +15,4 @@ Now to set up a Discord application to receive Blender rich presence.
 
 6. Click **Add Image(s)** then upload the image you just downloaded.
 
-7. Go back to the "General Information" tab and click the Copy button under "Client ID".
+To get your client ID, go to the "General Information" tab and click the "Copy" button under "Client ID".
